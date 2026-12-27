@@ -26,7 +26,7 @@ Reference architectures, not only code samples. For each project, I aim to cover
 
 I have 22+ years in technology across Google, AWS and IBM. I work with CIOs, CTOs and business heads to turn AI ambition into a business case they can defend, then set the architecture and see it through to adoption.
 
-- **Google Cloud:** technical lead for enterprise accounts across AI, application modernisation and data platforms. Nine Google Cloud awards since 2024, including First of a Kind and Strategic Win of the Quarter.
+- **Google Cloud:** technical lead for enterprise accounts across AI, application modernisation and data platforms. 
 - **AWS:** owned delivery assurance for partner-led enterprise projects, helped system integrators build their cloud practices, and co-authored the white paper *Implementing Microservices on AWS*.
 - **IBM:** ten years leading projects, teams and enterprise architecture for large clients.
 
