@@ -1,8 +1,10 @@
 # Hi, I'm Rajiv 👋
 
-I design enterprise AI and cloud platforms, and I share what I learn about running them safely in production.
+**Enterprise AI & Cloud Architect at Google Cloud** | Generative AI, Agentic AI, RAG, LLM Evaluation | ex-AWS, ex-IBM
 
-I'm a **Customer Engineer (Pre-Sales AI & Cloud Architect) at Google Cloud** in India, with 22+ years in technology across Google, AWS, IBM and Sopra Steria. I started as a Java engineer, and I still like to build things to understand them.
+I help large enterprises decide where AI will pay off, how to govern it, and how to run it safely in production. Here I share the architecture side of that work.
+
+🌐 [Website](https://rajiv-kumar-ai.web.app/) | 💼 [LinkedIn](https://www.linkedin.com/in/rajiv-kumar-sa/)
 
 ## What I'm working on
 
@@ -12,13 +14,7 @@ I'm a **Customer Engineer (Pre-Sales AI & Cloud Architect) at Google Cloud** in 
 
 ## What you'll find here
 
-Reference architectures, not only code samples. For each project, I aim to cover:
-
-1. The problem it solves
-2. The architecture and why I chose it
-3. The trade-offs
-4. What can go wrong
-5. How to run it
+Reference architectures, not only code samples. For each project, I aim to cover the problem, the design and why I chose it, the trade-offs, what can go wrong, and how to run it.
 
 ## How I think about AI architecture
 
@@ -28,12 +24,18 @@ Reference architectures, not only code samples. For each project, I aim to cover
 
 ## Background
 
-- Google Cloud Professional Cloud Architect and Professional Machine Learning Engineer
-- Co-author of the AWS white paper *Implementing Microservices on AWS*
-- MBA, Faculty of Management Studies, University of Delhi
+I have 22+ years in technology across Google, AWS and IBM. I work with CIOs, CTOs and business heads to turn AI ambition into a business case they can defend, then set the architecture and see it through to adoption.
 
-## Connect
+- **Google Cloud:** technical lead for enterprise accounts across AI, application modernisation and data platforms. Nine Google Cloud awards since 2024, including First of a Kind and Strategic Win of the Quarter.
+- **AWS:** owned delivery assurance for partner-led enterprise projects, helped system integrators build their cloud practices, and co-authored the white paper *Implementing Microservices on AWS*.
+- **IBM:** ten years leading projects, teams and enterprise architecture for large clients.
 
-[LinkedIn]([your LinkedIn URL])
+I started as a Java software engineer and later earned an MBA from FMS Delhi. I can challenge a design and defend a business case in the same meeting.
 
-*Views are my own. Projects here use public information only and contain no customer or employer confidential material.*
+**Core focus:** AI Strategy | Enterprise AI Architecture | Generative AI | Agentic AI | RAG | LLM Evaluation | Model Context Protocol (MCP) | AI Governance & Security | Google Cloud & Vertex AI | AWS | CXO Advisory
+
+## Let's connect
+
+If you are building AI into the core of your business, I would be glad to connect on [LinkedIn](https://www.linkedin.com/in/rajiv-kumar-sa/).
+
+*Views are my own. Projects here use public information only and contain no confidential customer or employer material.*
